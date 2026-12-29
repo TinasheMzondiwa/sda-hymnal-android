@@ -1,6 +1,6 @@
 [versions]
 app = "3.8.0"
-android-billing = "9.1.0"
+android-billing = "9.2.1"
 androidx-activity = "1.13.0"
 androidx-annotations = "1.11.0"
 androidx-browser = "1.10.0"
